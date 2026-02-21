@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: todo-backend
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/todo_db?serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: QWERqwer@1817
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  jackson:
+    serialization:
+      indent-output: true
